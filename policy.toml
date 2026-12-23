@@ -1,0 +1,12 @@
+# Expense policy. Change limits here; the decision logic is in expense_pipeline/rules.py.
+
+categories = ["meal", "transport", "accommodation", "equipment", "software", "services", "other"]
+
+[limits]
+meal_eur = 30.00                  # rule 1
+client_meal_eur = 80.00           # rule 1, client's name must be stated
+accommodation_per_night_eur = 120.00  # rule 3
+purchase_auto_approve_eur = 200.00    # rule 4, inclusive
+
+[matching]
+amount_tolerance_eur = 0.01       # rule 8
